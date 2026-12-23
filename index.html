@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151919">
+  <meta name="description" content="Портфолио Жибек Солпиевой — ГИС, картография и AI.">
+  <title>Жибек Солпиева · ГИС и AI</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="botanical.css">
+  <link rel="stylesheet" href="course-update.css">
+  <link rel="stylesheet" href="liquid-glass.css">
+  <script defer src="scene.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="wind.js"></script>
+</head>
+<body>
+  <a class="skip" href="#home" data-en="Skip to content">К содержанию</a>
+  <div class="scene" aria-hidden="true">
+    <div class="day"><video id="landscape" muted loop playsinline preload="none" poster="assets/terskey-hero-v2.png" data-src="assets/terskey-hero-preview.mp4"></video><canvas id="lens"></canvas></div>
+    <div class="forest"></div><div class="night"></div><div class="scene-shade"></div>
+  </div>
+  <div class="wind-petals" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="На главную" data-en-label="Home"><span class="brand-mark" aria-hidden="true"><img class="monogram-bud" src="assets/petal-mark.svg" alt=""></span></a>
+    <nav class="desktop-nav" aria-label="Навигация" data-en-label="Navigation"><a href="#projects" data-en="Projects">Проекты</a><a href="#learning" data-en="Learning">Обучение</a><a href="#about" data-en="About">Обо мне</a><a href="#services" data-en="Services">Услуги</a><a href="#process" data-en="Process">Процесс</a><a href="#contact" data-en="Contact">Контакты</a></nav>
+    <div class="header-actions"><button class="lang-switch" type="button" aria-label="Switch to English">EN</button><a class="resume-link" href="resume/ru/index.html"><span data-en="CV">Резюме</span><span aria-hidden="true">↗</span></a><details class="mobile-nav"><summary aria-label="Меню" data-en-label="Menu">☰</summary><nav aria-label="Навигация" data-en-label="Navigation"><a href="#projects" data-en="Projects">Проекты</a><a href="#learning" data-en="Learning">Обучение</a><a href="#about" data-en="About">Обо мне</a><a href="#services" data-en="Services">Услуги</a><a href="#process" data-en="Process">Процесс</a><a href="#contact" data-en="Contact">Контакты</a></nav></details></div>
+  </header>
+  <button class="motion-control" id="motion-control" type="button" aria-label="Остановить анимацию">Ⅱ</button>
+  <main>
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker"><span class="dot"></span><span data-en="PORTFOLIO · GIS AND AI">ПОРТФОЛИО · ГИС И AI</span></p>
+        <h1 id="hero-title"><span data-en="Zhibek">Жибек</span><em data-en="Solpieva">Солпиева</em></h1>
+        <p class="role" data-en="GIS expert with experience leading digital projects">ГИС-эксперт с опытом руководства цифровыми проектами</p>
+        <p class="hero-intro" data-en="Developing my skills in AI project and product management.">Развиваюсь в управлении ИИ-проектами и продуктами.</p>
+        <div class="actions"><a class="button primary" href="#projects"><span data-en="My work">Мои работы</span><span aria-hidden="true">↘</span></a><a class="button secondary" href="#contact" data-en="Get in touch">Связаться</a></div>
+      </div>
+      <a class="scroll-card" href="#projects" aria-label="Перейти к работам" data-en-label="Go to projects"><span class="scroll-arrow" aria-hidden="true">↓</span></a>
+    </section>
+
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="SELECTED WORK">ИЗБРАННЫЕ РАБОТЫ</p>
+          <h2 id="projects-title" data-en="Selected projects">Избранные работы</h2>
+          <p class="lede" data-en="Practical assignments and a professional GIS project show how I work with maps, open data, AI video and web prototypes.">Учебные работы и рабочий ГИС-проект показывают мой подход к картам, открытым данным, ИИ-видео и веб-прототипам.</p>
+        </div>
+        <div class="carousel" role="region" aria-roledescription="карусель" aria-labelledby="projects-title">
+          <a class="text-link" href="#film-comparison" data-en="How I compared the video versions">Как я сравнила версии ролика</a><div class="carousel-stage" id="project-stage">
+            <article class="project-card" data-id="terskey" data-position="0" aria-roledescription="слайд" aria-label="1 / 3">
+              <div class="project-art terskey-cover">
+                <img class="cover-landscape" src="assets/terskey-maral.jpg" alt="Марал на фоне елей и гор" data-en-alt="A maral against fir trees and mountains">
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow" data-en="GIS PROJECT · CAMP ALA-TOO">ГИС-ПРОЕКТ · CAMP ALA-TOO</p>
+                <h3 data-en="Wild Terskey">Дикий Терскей</h3>
+                <p data-en="I mapped generalized ungulate observations for CAMP Ala-Too and used NotebookLM to organize the project materials. The result is an interactive map.">Для проекта CAMP Ala-Too выполнила ГИС-анализ наблюдений за копытными и структурировала материалы в NotebookLM. Результат — интерактивная карта.</p>
+                <button type="button" class="button case-open" data-case="terskey"><span data-en="View case study">Смотреть кейс</span><span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+            <article class="project-card" data-id="forests" data-position="1" aria-roledescription="слайд" aria-label="2 / 3">
+              <div class="project-art forest-art">
+                <img src="assets/forests.webp" alt="Лесной пейзаж на фоне гор Кыргызстана" data-en-alt="Forest landscape with mountains in Kyrgyzstan">
+              </div>
+              <div class="project-copy">
+                <p class="eyebrow" data-en="COURSE ASSIGNMENT · OPEN DATA">УЧЕБНАЯ РАБОТА · ОТКРЫТЫЕ ДАННЫЕ</p>
+                <h3 data-en="Forests of Kyrgyzstan">Леса Кыргызстана</h3>
+                <p data-en="For an assignment set by my mentor, I built a website with interactive charts of reforestation using open statistics from Kyrgyzstan’s National Statistical Committee.">По заданию ментора создала сайт с интерактивными графиками лесовосстановления по открытым данным Нацстаткома КР.</p>
+                <button type="button" class="button case-open" data-case="forests"><span data-en="View case study">Смотреть кейс</span><span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+            <article class="project-card" data-id="snow" data-position="-1" aria-roledescription="слайд" aria-label="3 / 3">
+              <div class="project-art film-art"><img src="assets/snow.jpg" alt="Маралёнок рядом с маралом в заснеженном лесу" data-en-alt="A young deer beside a maral in a snowy forest"></div>
+              <div class="project-copy">
+                <p class="eyebrow" data-en="COURSE ASSIGNMENT · AI FILM">УЧЕБНАЯ РАБОТА · ИИ-ВИДЕО</p>
+                <h3 data-en="While It Snows">Пока идёт снег</h3>
+                <p data-en="I wrote a script for an environmental film and created versions in Google Flow and Seedance. I compared them and selected the Flow version for the final screening.">По своему сценарию создала экологический ролик в Google Flow и Seedance. Сравнила версии и выбрала Google Flow для итогового показа.</p>
+                <button type="button" class="button case-open" data-case="snow"><span data-en="Watch film">Смотреть ролик</span><span aria-hidden="true">▷</span></button>
+              </div>
+            </article>
+            
+          </div>
+          <div class="project-picker"><button class="button secondary" type="button" data-project-index="0" data-en="Wild Terskey">Дикий Терскей</button><button class="button secondary" type="button" data-project-index="1" data-en="Forests of Kyrgyzstan">Леса Кыргызстана</button><button class="button secondary" type="button" data-project-index="2" data-en="While It Snows">Пока идёт снег</button></div><div class="carousel-controls">
+            <button class="round-control" type="button" data-direction="-1" aria-label="Предыдущий проект" data-en-label="Previous project">←</button>
+            <span class="slide-count" aria-live="polite" aria-atomic="true">01 / 03</span>
+            <button class="round-control" type="button" data-direction="1" aria-label="Следующий проект" data-en-label="Next project">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" class="section learning" aria-labelledby="learning-title">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="COURSE RESULTS">РЕЗУЛЬТАТЫ ОБУЧЕНИЯ</p>
+          <h2 id="learning-title" data-en="What I learned">Чему я научилась</h2>
+        </div>
+        <ol class="learning-list reveal">
+          <li data-en="Formulate clear AI tasks and check the answers.">Формулировать задачи для ИИ и проверять ответы.</li>
+          <li data-en="Build and test web prototypes with Codex.">Создавать и проверять веб-прототипы с Codex.</li>
+          <li data-en="Create videos in Google Flow and Seedance.">Создавать видео в Google Flow и Seedance.</li>
+          <li data-en="Compare AI tools by quality and generation costs.">Сравнивать ИИ-инструменты по качеству и затратам.</li>
+          <li data-en="Structure project materials in NotebookLM.">Структурировать материалы в NotebookLM.</li>
+        </ol>
+        <div id="film-comparison" class="comparison reveal" aria-labelledby="comparison-title">
+          <div class="comparison-heading"><p class="eyebrow" data-en="PRACTICAL EXAMPLE">ПРИМЕР ИЗ ПРАКТИКИ</p><h3 id="comparison-title" data-en="While It Snows: Flow and Seedance">«Пока идёт снег» · Flow и Seedance</h3></div>
+          <div class="comparison-grid">
+            <figure><img src="assets/learning-flow.jpg" loading="lazy" alt="Кадр версии Google Flow со стадом в заснеженной долине" data-en-alt="Google Flow frame showing a herd in a snowy valley"><figcaption><strong>Google Flow</strong><span data-en="More detail in Full HD. Generation stayed within the free limit.">Больше деталей в Full HD. Генерация уложилась в бесплатный лимит.</span></figcaption></figure>
+            <figure><img src="assets/learning-seedance.jpg" loading="lazy" alt="Кадр версии Seedance со стадом у реки" data-en-alt="Seedance frame showing a herd by the river"><figcaption><strong>Seedance</strong><span data-en="More expressive movement by the river. The 480p version required more resources.">Выразительнее движение у реки. Версия в 480p потребовала больше ресурсов.</span></figcaption></figure>
+          </div>
+          <p class="comparison-result" data-en="I chose Google Flow for the final screening.">Для итогового показа выбрала Google Flow.</p>
+          <a class="text-link" href="https://drive.google.com/file/d/1ah_-T6FMZaTTD5Ct4y6EoEG445668HaD/view" data-en="View the Seedance version">Посмотреть версию Seedance</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="section-inner about-content">
+        <div class="section-heading reveal"><p class="eyebrow" data-en="ABOUT ME">ОБО МНЕ</p><h2 id="about-title" data-en="About me">Обо мне</h2></div>
+        <div class="about-details reveal">
+          <div class="about-story">
+            <p class="about-position" data-en="I’m Zhibek Solpieva, a GIS expert with six years of experience.">Я Жибек Солпиева, ГИС-эксперт с шестилетним опытом работы.</p>
+            <p data-en="For three years I led a web cartography department and oversaw the national geoportal KyrgyzMap. I started learning about AI to test ideas for digital services faster and expand how I work with geospatial data. I’m now developing my skills in AI project and product management.">Три года руководила отделом веб-картографирования и сопровождением государственного геопортала KyrgyzMap. Пришла изучать ИИ, чтобы быстрее проверять идеи цифровых сервисов и расширять возможности работы с геоданными. Сейчас развиваюсь в управлении ИИ-проектами и продуктами.</p>
+            <a class="text-link" href="https://www.kyrgyzmap.kg/#/" target="_blank" rel="noopener noreferrer">KyrgyzMap</a>
+            <a class="button secondary" href="resume/ru/index.html"><span data-en="View CV">Открыть веб-резюме</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <aside class="education">
+            <p class="eyebrow" data-en="EDUCATION">ОБРАЗОВАНИЕ</p>
+            <h3 data-en="MSc in Geoinformatics and Cartography">MSc по геоинформатике и картографии</h3>
+            <p data-en="University of Salzburg and Palacký University Olomouc.">Зальцбургский университет и Университет Палацкого в Оломоуце.</p>
+          </aside><article class="storymap-card secondary"><h3>«Баатырлар» · StoryMap</h3><p class="storymap-role" data-en="Led the project">Руководила реализацией проекта</p>
+            <p data-en="This interactive map commemorates people from Kyrgyzstan who took part in the Great Patriotic War and shares their stories.">Интерактивная карта сохраняет память об уроженцах Кыргызстана, участвовавших в Великой Отечественной войне, и знакомит с их историями.</p><a class="text-link" href="https://baatyrlar.github.io/" data-en="Open StoryMap ↗">Открыть StoryMap ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section expertise" aria-labelledby="services-title">
+      <div class="section-inner">
+        <div class="section-heading reveal"><p class="eyebrow" data-en="EXPERTISE">КОМПЕТЕНЦИИ</p><h2 id="services-title" data-en="How I can help">Чем я могу помочь</h2></div>
+        <div class="service-list reveal"><article><div><h3 data-en="Geospatial analysis and maps">Работа с геоданными и картами</h3><p data-en="An interactive map and spatial analysis findings for your project.">Интерактивная карта и выводы пространственного анализа по вашей задаче.</p></div></article>
+<article><div><h3 data-en="AI prototyping">Прототипирование с ИИ</h3><p data-en="A working web prototype to test your idea and gather feedback. I can compare tools by quality and cost when needed.">Рабочий веб-прототип, на котором можно проверить идею и собрать обратную связь. При необходимости сравню инструменты по качеству и затратам.</p></div></article>
+<article><div><h3 data-en="Organizing project materials">Структурирование материалов</h3><p data-en="A searchable knowledge base for your project documents.">База знаний по документам проекта, в которой легко найти нужные материалы.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section process" aria-labelledby="process-title">
+      <div class="section-inner">
+        <div class="section-heading reveal"><p class="eyebrow" data-en="WORKFLOW">ПРОЦЕСС</p><h2 id="process-title" data-en="How I work">Как я работаю</h2></div>
+        <ol class="process-strip reveal">
+          <li><b>01</b><span data-en="Clarify the task, requirements and success criteria.">Уточняю задачу, требования и критерии результата.</span></li>
+          <li><b>02</b><span data-en="Gather and check materials, then prepare a first version.">Проверяю материалы и готовлю первый вариант.</span></li>
+          <li><b>03</b><span data-en="Review the result together and make revisions.">Обсуждаю результат и вношу правки.</span></li>
+          <li><b>04</b><span data-en="Deliver the result and explain how to use it.">Передаю результат и поясняю, как с ним работать.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="section-inner">
+        <div class="contact-panel reveal">
+          <p class="eyebrow" data-en="CONTACT">КОНТАКТЫ</p>
+          <h2 id="contact-title" data-en="Let’s connect">Давайте свяжемся</h2>
+          <p class="lede" data-en="GIS expert with experience leading digital projects. Developing my skills in AI project and product management.">ГИС-эксперт с опытом руководства цифровыми проектами. Развиваюсь в управлении ИИ-проектами и продуктами.</p>
+          <div class="actions">
+            <a class="button primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=solpieva.zhibek%40gmail.com" target="_blank" rel="noopener noreferrer"><span data-en="Compose in Gmail">Написать в Gmail</span><span aria-hidden="true">↗</span></a>
+          </div><p class="contact-address">solpieva.zhibek@gmail.com</p>
+        </div>
+        <footer><div class="footer-row"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><img class="monogram-bud" src="assets/petal-mark.svg" alt=""></span><span data-en="Zhibek Solpieva">Жибек Солпиева</span></a><div><a href="#projects" data-en="Projects">Проекты</a><a href="#learning" data-en="Learning">Обучение</a><a href="#about" data-en="About">Обо мне</a><a href="resume/ru/index.html" data-en="CV">Резюме</a></div></div></footer>
+      </div>
+    </section>
+  </main>
+  <div id="dialog-host"></div>
+</body>
+</html>

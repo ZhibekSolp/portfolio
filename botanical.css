@@ -1,0 +1,123 @@
+/* A glass bud opens from the monogram in the navigation. */
+.brand-mark {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+  height: auto;
+  padding-right: .22em;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  flex: 0 0 auto;
+  color: var(--ink);
+  font: 600 clamp(2.7rem, 3.2vw, 3.35rem)/.9 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -.09em;
+}
+.monogram-bud {
+  position: absolute;
+  right: -.22em;
+  top: -.22em;
+  width: .59em;
+  height: .59em;
+  transform-origin: 18% 80%;
+  animation: open-bud 1.35s .2s cubic-bezier(.2,.75,.2,1) both;
+}
+@keyframes open-bud {
+  from { opacity: 0; transform: rotate(-48deg) scale(.08); }
+  to { opacity: 1; transform: rotate(0) scale(1); }
+}
+.footer-row .monogram-bud { animation: none; }
+.nav-cta {
+  position: relative;
+  z-index: 1;
+  color: var(--ink);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.nav-cta span { position: relative; z-index: 1; }
+.wind-petals {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+.wind-petals img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.motion-paused .wind-petals { visibility: hidden; }
+
+/* Keep the full relief map visible in its original proportions. */
+.project-art { aspect-ratio: 680 / 314; }
+.project-art > img { object-fit: cover; }
+.cover-map { background: #d4d8cb; }
+.cover-map > img { object-fit: contain; }
+.forest-art { background: #28362d; }
+.forest-art > img { object-position: 50% 44%; }
+.film-art > img { object-position: 50% 30%; }
+.carousel-stage { height: clamp(30rem, calc(27.7vw + 16rem), 47rem); }
+.project-card[data-position="0"] { border-color: rgba(160,223,191,.42); }
+.project-card[data-position="0"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(160deg, rgba(243,239,229,.4), transparent 32%, transparent 68%, rgba(160,223,191,.22));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.project-card:not([data-position="0"]) .project-copy { opacity: 0; }
+.project-copy { transition: opacity .2s; }
+
+/* Reuse the contours from the resume, cropped to the outer edges. */
+.expertise, .process { overflow: clip; }
+.expertise > .section-inner, .process > .section-inner { position: relative; z-index: 1; }
+.expertise::before, .process::before, .process::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("resume/glass-contours.svg") calc(100% + min(13vw, 190px)) center / min(55vw, 800px) auto no-repeat;
+  opacity: .11;
+  -webkit-mask-image: linear-gradient(to right, transparent 80%, #000 100%);
+  mask-image: linear-gradient(to right, transparent 80%, #000 100%);
+  pointer-events: none;
+}
+.process::after {
+  background-position: calc(0% - min(16vw, 220px)) center;
+  background-size: min(48vw, 690px) auto;
+  opacity: .075;
+  -webkit-mask-image: linear-gradient(to left, transparent 84%, #000 100%);
+  mask-image: linear-gradient(to left, transparent 84%, #000 100%);
+}
+@media (max-width: 950px) {
+  .carousel-stage { height: clamp(29rem, calc(31vw + 16rem), 47rem); }
+}
+@media (max-width: 700px) {
+  .brand-mark { font-size: 2.3rem; }
+  .carousel-stage { height: clamp(23rem, calc(36vw + 15rem), 32rem); }
+  .expertise::before, .process::before {
+    background-position: calc(100% + 30vw) center;
+    background-size: 85vw auto;
+    opacity: .085;
+  }
+  .process::after {
+    background-position: -35vw center;
+    background-size: 80vw auto;
+    opacity: .06;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wind-petals { display: none; }
+  .monogram-bud { animation: none; }
+}
